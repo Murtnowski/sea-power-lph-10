@@ -56,6 +56,10 @@ An open lattice arm projects from the port catwalk aft of the elevator. Its gall
 
 To rebuild the model and its texture, run `python source/build_model.py` from the mod folder. The generator uses the Python standard library.
 
+## Development credit
+
+I used OpenAI Codex to help write the scripts that generate Tripoli’s model and deck texture, configure the ship, and create the trial scenarios. I guided the reconstruction using historical photographs and tested helicopter operations in Sea Power.
+
 ## License
 
 The [MIT License](LICENSE) covers the contributors' original work in this mod, including the ship model, texture, source code, configuration, scenarios, and documentation. You may adapt and redistribute those materials, including through Steam Workshop, with the license notice. Stock assets loaded from Sea Power and external reference materials remain subject to their respective owners' terms.
