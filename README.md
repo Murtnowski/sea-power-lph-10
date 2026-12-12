@@ -4,6 +4,10 @@ USS Tripoli is a standalone U.S. Navy vessel based on the Iwo Jima-class helicop
 
 ## Install on Steam
 
+[Subscribe to USS Tripoli on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855041745) to install the mod through Steam.
+
+For a manual installation from this repository:
+
 1. In Steam, right-click Sea Power and choose **Manage → Browse local files**.
 2. Copy the entire `USS Tripoli LPH-10` folder into `Sea Power_Data\StreamingAssets`. The mod's `_info.ini` should be directly inside `StreamingAssets\USS Tripoli LPH-10`.
 3. Launch Sea Power and check **Mod Manager**. Enable **USS Tripoli (LPH-10)** if its checkbox is clear.
